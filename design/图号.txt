@@ -1,0 +1,20 @@
+D01  design/characters/D01选中间G1.png
+D02  design/characters/D02体型.png
+D03  design/characters/D03表情.png
+D04  design/characters/D04日常.png
+D05  design/characters/D05喜剧.png
+D06  design/characters/D06情感.png
+K01  design/characters/K01短鼻.png
+K02  design/characters/K02表情.png
+K03  design/characters/K03动作.png
+L01  design/characters/L01阿梨复绘.png
+P01  design/acting/P01近路.png
+P02  design/acting/P02研究样本.png
+W01  archive/world/W01部落.png
+W02  archive/world/W02巨兽城.png
+W03  archive/world/W03遗迹.png
+X01  archive/visual/X01大墩初稿.png
+X02  archive/visual/X02大墩选角.png
+X03  archive/visual/X03咔咔选角.png
+X04  archive/visual/X04长鼻旧稿.png
+W、X 为旧稿，P 为有角色的表演参考，全部禁止作场景底图。
