@@ -1,1 +1,0 @@
-草稿按 E001_v01.txt 递增。独立点子用 IDEA_编号.txt。用户明确采用才移至 episodes/approved 并登记，不将提案当作历史。
